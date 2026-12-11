@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#490d20" />
+  <title>БОРЩЫЧ — доставка борща, за который стыдно не попросить добавки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <nav class="nav"><a class="brand" href="#top">БОРЩ<span>ЫЧ</span></a><div class="nav-links"><a href="#menu">Меню</a><a href="#ritual">Как варим</a></div><button class="cart" id="cartButton">корзина <b id="cartCount">0</b></button></nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-orb orb-a" data-depth=".10"></div><div class="hero-orb orb-b" data-depth="-.08"></div>
+      <p class="eyebrow" data-depth=".06">Доставка супа с характером · Москва</p>
+      <h1><span data-depth=".12">СУП,</span><span data-depth=".02">КОТОРЫЙ</span><i data-depth="-.09">ОБНИМАЕТ.</i></h1>
+      <div class="hero-bowl" aria-label="Иллюстрация тарелки борща" data-depth="-.17">
+        <div class="steam steam-1"></div><div class="steam steam-2"></div><div class="steam steam-3"></div>
+        <div class="dill dill-a">✦</div><div class="dill dill-b">✦</div><div class="dill dill-c">✦</div>
+        <div class="bowl"><div class="soup"><div class="cream"><i></i><i></i><i></i></div><span class="beet b1"></span><span class="beet b2"></span><span class="beet b3"></span></div></div>
+      </div>
+      <div class="hero-bottom"><p>Борщ на говяжьей грудинке.<br>Свёкла, которая не стесняется быть сладкой.</p><a class="round-cta" href="#menu"><span>выбрать<br>борщ</span><b>↘</b></a></div>
+      <div class="scroll-note">крути вниз <span>↓</span></div>
+    </section>
+
+    <section class="manifesto" id="ritual"><p class="section-kicker">НАШ РИТУАЛ</p><h2>Не «первое».<br><em>Главное блюдо дня.</em></h2><div class="manifesto-copy"><p>Мы не ускоряем бульон и не спорим с бабушкиной кастрюлей. Просто добавляем красивую коробку, тёплую пампушку и доставку, которая не опаздывает.</p><div class="stat"><b>8<span>ч</span></b><small>тихо кипит<br>наш бульон</small></div></div></section>
+
+    <section class="menu" id="menu"><div class="menu-head"><p class="section-kicker">ВЫБЕРИ СВОЙ</p><h2>БОРЩЕВОЙ<br>НАБОР</h2><p>Сегодня варим три настроения.<br>Сметана — всегда по любви.</p></div>
+      <div class="product-grid">
+        <article class="product hot"><div class="product-number">01</div><div class="product-art"><span>♥</span></div><p class="label">КЛАССИКА</p><h3>Тот самый<br>красный</h3><p class="description">Грудинка · свёкла · капуста · чесночная пампушка</p><div class="buy"><b>690 ₽</b><button data-product="Классика">в корзину <i>+</i></button></div></article>
+        <article class="product pale"><div class="product-number">02</div><div class="product-art"><span>☼</span></div><p class="label">БЕЗ МЯСА</p><h3>Свёкла<br>и нежность</h3><p class="description">Печёные овощи · фасоль · копчёная груша · укроп</p><div class="buy"><b>590 ₽</b><button data-product="Свёкла и нежность">в корзину <i>+</i></button></div></article>
+        <article class="product dark"><div class="product-number">03</div><div class="product-art"><span>✹</span></div><p class="label">ПОСЛЕ ВЕЧЕРИНКИ</p><h3>Острый<br>похмельный</h3><p class="description">Говядина · аджика · печёный перец · чёрный хлеб</p><div class="buy"><b>740 ₽</b><button data-product="Острый похмельный">в корзину <i>+</i></button></div></article>
+      </div>
+    </section>
+
+    <section class="cta-band"><p>твоя тарелка уже греется</p><a href="#menu">ЗАКАЗАТЬ БОРЩ <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand" href="#top">БОРЩ<span>ЫЧ</span></a><p>© 2026 · варим, а не суетимся</p><p>ежедневно 11:00 — 23:00</p></footer>
+  <div class="toast" id="toast">Добавили в корзину. Сметану тоже.</div>
+  <script src="app.js"></script>
+</body></html>
